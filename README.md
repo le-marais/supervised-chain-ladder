@@ -13,7 +13,8 @@ calendar diagonals.
 
 ## Quick start
 
-Python 3.10 or later.
+Tested on Python 3.14 (macOS). Any Python that installs the pinned packages
+should work.
 
 ```
 python -m venv .venv

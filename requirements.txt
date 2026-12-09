@@ -1,6 +1,6 @@
 # The exact environment the published results/ and figures/ were generated
-# with (Python 3.14). The numbers reproduce on any recent numpy/scipy; the
-# full pin also makes the figure files byte-identical.
+# with (Python 3.14). Pinning every package, not only numpy, scipy and
+# matplotlib, is what makes the figure files byte-identical.
 contourpy==1.3.3
 cycler==0.12.1
 fonttools==4.63.0
