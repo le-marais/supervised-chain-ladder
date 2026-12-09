@@ -159,15 +159,16 @@ def save(fig, out_dir, stem):
     """Write ``stem`` as vector PDF for the paper and PNG for everything else.
 
     The paper includes the PDF: its text is the body face at the body size, so it
-    stays sharp at any zoom and matches the surrounding page. The PNG is kept for
-    the slide deck and for previewing a change without opening a viewer. File
-    names stay lower case and hyphen separated because arXiv rejects names
-    containing spaces and its filesystem is case sensitive.
+    stays sharp at any zoom and matches the surrounding page. The PNG is for
+    previewing and comparing figures without a PDF viewer. The PDF carries no
+    creation date, so rerunning a script leaves an unchanged figure byte for
+    byte unchanged.
     """
     _settle_layout(fig)
     _check_inside_canvas(fig, stem)
     written = []
-    for suffix, kwargs in ((".pdf", {}), (".png", {"dpi": 400})):
+    for suffix, kwargs in ((".pdf", {"metadata": {"CreationDate": None}}),
+                           (".png", {"dpi": 400})):
         path = out_dir / f"{stem}{suffix}"
         fig.savefig(path, facecolor=SURFACE, **kwargs)
         written.append(path)
