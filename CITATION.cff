@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Supervising the chain ladder: replication code"
+type: software
+license: MIT
+authors:
+  - family-names: Marais
+    given-names: Stephan
+    orcid: "https://orcid.org/0009-0005-8432-2801"
+    affiliation: Dynamo Analytics
+  - family-names: Grove
+    given-names: James
+    orcid: "https://orcid.org/0009-0005-2765-2804"
+    affiliation: Dynamo Analytics
+preferred-citation:
+  type: article
+  title: "Supervising the chain ladder"
+  authors:
+    - family-names: Marais
+      given-names: Stephan
+    - family-names: Grove
+      given-names: James
+  year: 2026
