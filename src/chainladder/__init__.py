@@ -1,1 +1,1 @@
-"""Reproduction of multiplicative-error chain-ladder estimators (P.1.1)."""
+"""The Triangle container, Schedule P parsing and the VWA chain ladder."""

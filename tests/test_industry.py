@@ -83,13 +83,12 @@ def test_real_othliab_benchmark_is_heavier_than_company_6947(schedule_p_root):
 
 
 def test_zero_cells_are_excluded_from_ratio_calculations(tmp_path):
-    """Zero cumulative claims are excluded per dataset-selection.tex:3.
+    """Zero cumulative claims are excluded from the ratio sums.
 
     When a company has a zero value at a development period, that transition
     is not included in the ratio numerator or denominator, rather than
     computing (future_nonzero + other_future) / (0 + other_prior).
-    This pins the documented behavior against the superseded ratio-of-sums
-    approach used in vwa_ratio_of_sums_factors.
+    This pins that behaviour against a plain ratio of column sums.
     """
     folder = tmp_path / "comauto_pos_98-07"
     folder.mkdir(parents=True)
@@ -106,9 +105,8 @@ def test_zero_cells_are_excluded_from_ratio_calculations(tmp_path):
 def test_all_zero_development_period_gives_unity_ratio(tmp_path):
     """When all companies have zero at a development period, ratio is 1.0.
 
-    This is the documented fallback per dataset-selection.tex:3, which states
-    'where every observation in a development period was zero, a development
-    ratio of one was used.'
+    Where every observation in a development period is zero, a development
+    ratio of one is used.
     """
     folder = tmp_path / "comauto_pos_98-07"
     folder.mkdir(parents=True)

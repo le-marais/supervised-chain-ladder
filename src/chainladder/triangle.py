@@ -48,7 +48,7 @@ class Triangle:
 
         An accident year is usable at development period ``j`` when it has
         observations at both ``j`` and ``j+1`` and is not zero throughout: if
-        ``C_{i,l} = 0`` for all ``l <= j`` the observation is ignored (P.1.3).
+        ``C_{i,l} = 0`` for all ``l <= j`` the observation is ignored.
         Both arrays are empty when every available observation is ignored.
 
         Raises ``ValueError`` if no accident year has observations in both

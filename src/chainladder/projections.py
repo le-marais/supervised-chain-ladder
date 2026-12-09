@@ -1,4 +1,4 @@
-"""Chain-ladder projections and ultimate-loss confirmation (P.1.2)."""
+"""Chain-ladder projections and ultimate-loss confirmation."""
 
 import numpy as np
 

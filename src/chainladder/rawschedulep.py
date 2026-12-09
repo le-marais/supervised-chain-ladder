@@ -1,4 +1,4 @@
-"""Processing of the raw Schedule P extracts into per-dataset JSON (P.2).
+"""Processing of the raw Schedule P extracts into per-dataset JSON.
 
 ``data/schedule-p/raw`` holds one CSV per line of business, each a long table
 with a row per ``(GRCODE, AccidentYear, DevelopmentLag)``. The columns used
